@@ -1,0 +1,1 @@
+If you contribute to the PythonWiki, consider creating a page for yourself.
