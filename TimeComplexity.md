@@ -62,7 +62,7 @@ See dict -- the implementation is intentionally very similar.
 | **Operation** | **Average case** | **Worst Case** | **notes** |
 | --- | --- | --- | --- |
 | x in s | O(1) | O(n) |  |
-| Union s|t | [O(len(s)+len(t))](/moin/TimeComplexity_%28SetCode%29) |  |  |
+| Union s\|t | [O(len(s)+len(t))](/moin/TimeComplexity_%28SetCode%29) |  |  |
 | Intersection s&t | O(min(len(s), len(t))) | O(len(s) \* len(t)) | replace "min" with "max" if t is not a set |
 | Multiple intersection s1&s2&..&sn |  | (n-1)\*O(l) where l is max(len(s1),..,len(sn)) |  |
 | Difference s-t | O(len(s)) |  |  |
@@ -104,32 +104,4 @@ Notes
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-TimeComplexity (last edited 2023-01-19 22:35:03 by [AndrewBadr](/moin/AndrewBadr "AndrewBadr @ 65.88.88.179[65.88.88.179]"))
+TimeComplexity (last edited 2023-01-19 22:35:03 by [AndrewBadr](https://github.com/elena/python-wiki-replica/wiki/users/AndrewBadr "AndrewBadr @ 65.88.88.179[65.88.88.179]"))
